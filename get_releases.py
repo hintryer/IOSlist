@@ -1,7 +1,8 @@
 import requests
 
 def getReleases():
-    response = requests.get(f"{GITHUB_REPO_URL}/releases")
+    headers = {"Authorization": f"token {GITHUB_TOKEN}"}
+    response = requests.get(f"{GITHUB_REPO_URL}/releases", headers=headers, timeout=15)
     if response.status_code == 200:
         return response.json()
     else:
