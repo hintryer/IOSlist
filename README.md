@@ -82,3 +82,22 @@ python generate_bucket.py
 - `iloader`、`piliplus`、`legado` 是可在 Windows 上运行的应用。
 - LiveContainer、AirBeep、Asspp、iPadn、WQFiles、Tieba Pure、知乎--、DouDuo、GuoDuo 和 Legado 多平台测试包会下载对应 IPA 资源；需要用 SideStore、AltStore 等工具侧载到 iOS/iPadOS。
 - Swipt 提供 npm CLI 包 `@swipt/cli`，可通过 `scoop install ioslist/swipt` 安装；它不是独立 Windows 可执行文件或 iOS IPA。
+
+## SideStore / AltStore Source
+
+将以下地址添加到 SideStore 或 AltStore：
+
+```text
+https://raw.githubusercontent.com/hintryer/IOSlist/main/list.json
+```
+
+重新生成 source：
+
+```powershell
+python build_source.py
+```
+
+说明：
+
+- `list.json` 自动收集 `bucket/` 中所有 `.ipa` 下载条目。
+- Windows 应用不会加入 iOS source。

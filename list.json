@@ -1,0 +1,249 @@
+{
+  "name": "IOSlist SideInstall Source",
+  "identifier": "com.ioslist.sideinstall",
+  "sourceURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/list.json",
+  "subtitle": "iOS applications packaged from the IOSlist bucket",
+  "description": "Unsigned iOS IPA downloads maintained through this repository. Install and sign them with SideStore or another sideloading tool.",
+  "tintColor": "007AFF",
+  "featuredApps": [
+    "com.linkpass888.airbeep",
+    "wiki.qaq.Asspp",
+    "me.rrmm.douduo",
+    "me.rrmm.hongguo",
+    "app.local.iPadn"
+  ],
+  "apps": [
+    {
+      "name": "AirBeep",
+      "bundleIdentifier": "com.linkpass888.airbeep",
+      "developerName": "LinkPass888",
+      "subtitle": "iOS IPA (unsigned) that silences the start/end beeps of the built-in iOS call recording feature.",
+      "localizedDescription": "iOS IPA (unsigned) that silences the start/end beeps of the built-in iOS call recording feature.",
+      "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v2.5.2/airbeep-v2.5.2-unsigned.ipa",
+      "size": 5880046,
+      "version": "2.5.2",
+      "versionDate": "2026-12-04T01:56:17Z",
+      "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-04T01:56:17Z",
+          "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v2.5.2/airbeep-v2.5.2-unsigned.ipa",
+          "localizedDescription": "iOS IPA (unsigned) that silences the start/end beeps of the built-in iOS call recording feature.",
+          "size": 5880046,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Asspp",
+      "bundleIdentifier": "wiki.qaq.Asspp",
+      "developerName": "Lakr233",
+      "subtitle": "Asspp: multi-account App Store client for iOS",
+      "localizedDescription": "Asspp: multi-account App Store client for iOS",
+      "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
+      "size": 16458246,
+      "version": "4.2.0",
+      "versionDate": "2026-12-04T01:56:22Z",
+      "versions": [
+        {
+          "version": "4.2.0",
+          "date": "2026-12-04T01:56:22Z",
+          "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
+          "localizedDescription": "Asspp: multi-account App Store client for iOS",
+          "size": 16458246,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "DouDuo",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "DouDuo：适配 iPhone 和 iPad 的第三方抖音客户端",
+      "localizedDescription": "DouDuo：适配 iPhone 和 iPad 的第三方抖音客户端",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
+      "size": 22076053,
+      "version": "2.0.8",
+      "versionDate": "2026-12-04T01:56:39Z",
+      "versions": [
+        {
+          "version": "2.0.8",
+          "date": "2026-12-04T01:56:39Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
+          "localizedDescription": "DouDuo：适配 iPhone 和 iPad 的第三方抖音客户端",
+          "size": 22076053,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "GuoDuo",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "subtitle": "GuoDuo：原生 SwiftUI 红果短剧客户端",
+      "localizedDescription": "GuoDuo：原生 SwiftUI 红果短剧客户端",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
+      "size": 8225246,
+      "version": "1.1.6",
+      "versionDate": "2026-12-04T01:56:41Z",
+      "versions": [
+        {
+          "version": "1.1.6",
+          "date": "2026-12-04T01:56:41Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
+          "localizedDescription": "GuoDuo：原生 SwiftUI 红果短剧客户端",
+          "size": 8225246,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "iPadn",
+      "bundleIdentifier": "app.local.iPadn",
+      "developerName": "mengangs",
+      "subtitle": "iPadn: iOS App Store IPA downloader and installer",
+      "localizedDescription": "iPadn: iOS App Store IPA downloader and installer",
+      "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+      "size": 50052300,
+      "version": "2.3.5",
+      "versionDate": "2026-12-04T01:56:54Z",
+      "versions": [
+        {
+          "version": "2.3.5",
+          "date": "2026-12-04T01:56:54Z",
+          "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
+          "localizedDescription": "iPadn: iOS App Store IPA downloader and installer",
+          "size": 50052300,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "LiveContainer",
+      "bundleIdentifier": "com.kdt.livecontainer",
+      "developerName": "LiveContainer",
+      "subtitle": "Run iOS apps without actually installing them!",
+      "localizedDescription": "Run iOS apps without actually installing them!",
+      "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
+      "size": 23997759,
+      "version": "3.8.14",
+      "versionDate": "2026-12-04T01:57:01Z",
+      "versions": [
+        {
+          "version": "3.8.14",
+          "date": "2026-12-04T01:57:01Z",
+          "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
+          "localizedDescription": "Run iOS apps without actually installing them!",
+          "size": 23997759,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "PiliPlus",
+      "bundleIdentifier": "com.example.piliplus",
+      "developerName": "bggRGjQaUbCoE",
+      "subtitle": "PiliPlus: third-party BiliBili client for iOS",
+      "localizedDescription": "PiliPlus: third-party BiliBili client for iOS",
+      "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1+5655.ipa",
+      "size": 25053075,
+      "version": "2.2.1",
+      "versionDate": "2026-12-04T01:57:07Z",
+      "versions": [
+        {
+          "version": "2.2.1",
+          "date": "2026-12-04T01:57:07Z",
+          "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1+5655.ipa",
+          "localizedDescription": "PiliPlus: third-party BiliBili client for iOS",
+          "size": 25053075,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "Swipt",
+      "bundleIdentifier": "io.nekohasekai.swipt",
+      "developerName": "swipt-automation",
+      "subtitle": "The universal iOS and Android automation platform",
+      "localizedDescription": "The universal iOS and Android automation platform",
+      "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+      "size": 65347901,
+      "version": "0.1.0",
+      "versionDate": "2026-12-04T01:57:28Z",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-04T01:57:28Z",
+          "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+          "localizedDescription": "The universal iOS and Android automation platform",
+          "size": 65347901,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "subtitle": "TiebaPure-iOS：SwiftUI 第三方百度贴吧客户端",
+      "localizedDescription": "TiebaPure-iOS：SwiftUI 第三方百度贴吧客户端",
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+      "size": 9347637,
+      "version": "1.4.15",
+      "versionDate": "2026-12-04T01:57:33Z",
+      "versions": [
+        {
+          "version": "1.4.15",
+          "date": "2026-12-04T01:57:33Z",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
+          "localizedDescription": "TiebaPure-iOS：SwiftUI 第三方百度贴吧客户端",
+          "size": 9347637,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "WQ Files",
+      "bundleIdentifier": "cz.kolbi.wqfiles",
+      "developerName": "kolbicz",
+      "subtitle": "WQ Files：iOS免越狱文件浏览器与应用数据管理器",
+      "localizedDescription": "WQ Files：iOS免越狱文件浏览器与应用数据管理器",
+      "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+      "size": 2368670,
+      "version": "0.9.32",
+      "versionDate": "2026-12-04T01:57:35Z",
+      "versions": [
+        {
+          "version": "0.9.32",
+          "date": "2026-12-04T01:57:35Z",
+          "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+          "localizedDescription": "WQ Files：iOS免越狱文件浏览器与应用数据管理器",
+          "size": 2368670,
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "知乎--",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "subtitle": "zhihu-minus-minus：轻量第三方知乎客户端",
+      "localizedDescription": "zhihu-minus-minus：轻量第三方知乎客户端",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+      "size": 14916202,
+      "version": "0.10.1",
+      "versionDate": "2026-12-04T01:57:41Z",
+      "versions": [
+        {
+          "version": "0.10.1",
+          "date": "2026-12-04T01:57:41Z",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
+          "localizedDescription": "zhihu-minus-minus：轻量第三方知乎客户端",
+          "size": 14916202,
+          "minOSVersion": "15.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
