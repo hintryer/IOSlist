@@ -1,0 +1,17 @@
+{
+  "version": "nightly",
+  "description": "The universal iOS and Android automation platform",
+  "homepage": "https://github.com/swipt-automation/swipt",
+  "license": "GPL-3.0-or-later",
+  "url": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
+  "hash": "sha256:f51f7a907490069e749c4078fc3a4be44e98982170ccce578984096d6eee47f8",
+  "checkver": {
+    "github": "swipt-automation/swipt",
+    "regex": "Swipt\\.ipa"
+  },
+  "notes": [
+    "This is an iOS IPA package. It cannot run on Windows.",
+    "Use iLoader, Sideloadly, SideStore, or AltStore to install it on iOS.",
+    "The asset is from the Swipt nightly GitHub Release."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "version": "0.9.32",
+  "description": "WQ Files：iOS免越狱文件浏览器与应用数据管理器",
+  "homepage": "https://github.com/kolbicz/WQFiles",
+  "license": "GPL-3.0",
+  "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
+  "hash": "sha256:00a1f4dbae9adcd63c358d1ed0d3db5b4b5150dcfbd8fd3481e0f85a2801e3a6",
+  "checkver": "github",
+  "autoupdate": {
+    "url": "https://github.com/kolbicz/WQFiles/releases/download/v$version/WQFiles.ipa"
+  },
+  "notes": ["Scoop only archives the iOS IPA; use iLoader or Sideloadly to install it on iOS."]
+}

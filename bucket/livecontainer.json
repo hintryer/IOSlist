@@ -1,0 +1,19 @@
+{
+    "version": "nightly",
+    "description": "Run iOS apps without actually installing them!",
+    "homepage": "https://github.com/LiveContainer/LiveContainer",
+    "license": "AGPL-3.0",
+    "url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
+    "hash": "sha256:9cc00834bc7256e8f8c1923dfaf01e8aafa8d8338188378268fd82b07ad90027",
+    "checkver": {
+        "github": "LiveContainer/LiveContainer",
+        "regex": "LiveContainer\\+SideStore\\.ipa"
+    },
+    "autoupdate": {
+        "url": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa"
+    },
+    "notes": [
+        "This is an iOS/iPadOS IPA package bundled with SideStore.",
+        "It cannot run on Windows; use SideStore, AltStore, or another iOS sideloading tool."
+    ]
+}
