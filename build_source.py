@@ -5,14 +5,56 @@ import os
 import plistlib
 import zipfile
 import datetime
-
 import requests
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BUCKET = os.path.join(ROOT, "bucket")
 OUT = os.path.join(ROOT, "list.json")
+ICONS = os.path.join(ROOT, "assets", "icons")
+RAW_ICON_BASE = "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons"
+os.makedirs(ICONS, exist_ok=True)
 
 apps = []
+
+
+def extract_icon(archive, info):
+    names = archive.namelist()
+    preferred = []
+
+    icons = info.get("CFBundleIcons", {}) if info else {}
+    primary = icons.get("CFBundlePrimaryIcon", {}) if isinstance(icons, dict) else {}
+    if isinstance(primary, dict):
+        preferred.extend(primary.get("CFBundleIconFiles", []) or [])
+    if info:
+        preferred.extend(info.get("CFBundleIconFiles", []) or [])
+
+    for base in preferred:
+        for name in names:
+            lower_name = name.lower()
+            if lower_name.endswith((".png", ".jpg", ".jpeg")):
+                if base.lower() in os.path.basename(lower_name):
+                    return name
+
+    candidates = []
+    for name in names:
+        lower_name = name.lower()
+        if lower_name.endswith(".png") and ".app/" in lower_name:
+            basename = os.path.basename(lower_name)
+            if "icon" in basename or "app" in basename:
+                candidates.append(name)
+
+    best = None
+    best_size = 0
+    for name in candidates:
+        try:
+            size = len(archive.read(name))
+            if size > best_size:
+                best = name
+                best_size = size
+        except Exception:
+            continue
+    return best
+
 
 for path in glob.glob(os.path.join(BUCKET, "*.json")):
     with open(path, "r", encoding="utf-8") as f:
@@ -28,6 +70,7 @@ for path in glob.glob(os.path.join(BUCKET, "*.json")):
     bundle_id = None
     app_version = manifest.get("version")
     app_name = os.path.splitext(os.path.basename(path))[0]
+    info = {}
 
     with zipfile.ZipFile(io.BytesIO(response.content)) as archive:
         plist_names = [name for name in archive.namelist() if name.endswith(".app/Info.plist")]
@@ -49,6 +92,18 @@ for path in glob.glob(os.path.join(BUCKET, "*.json")):
 
     release_date = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")
 
+    icon_url = f"https://github.com/{developer}.png?size=512" if developer != "Unknown" else None
+    try:
+        with zipfile.ZipFile(io.BytesIO(response.content)) as archive:
+            icon_name = extract_icon(archive, info)
+            if icon_name:
+                icon_path = os.path.join(ICONS, f"{bundle_id}.png")
+                with archive.open(icon_name) as source, open(icon_path, "wb") as target:
+                    target.write(source.read())
+                icon_url = f"{RAW_ICON_BASE}/{bundle_id}.png"
+    except Exception:
+        pass
+
     app = {
         "name": app_name,
         "bundleIdentifier": bundle_id,
@@ -59,13 +114,14 @@ for path in glob.glob(os.path.join(BUCKET, "*.json")):
         "size": len(response.content),
         "version": str(app_version),
         "versionDate": release_date,
+        "iconURL": icon_url,
         "versions": [{
             "version": str(app_version),
             "date": release_date,
             "downloadURL": url,
             "localizedDescription": description,
             "size": len(response.content),
-            "minOSVersion": "15.0"
+            "minOSVersion": "17.0"
         }]
     }
     apps.append(app)

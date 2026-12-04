@@ -1,6 +1,6 @@
 {
   "version": "nightly",
-  "description": "The universal iOS and Android automation platform",
+  "description": "自动化平台。包含：切换 App Store 账号、 跳过中国广告",
   "homepage": "https://github.com/swipt-automation/swipt",
   "license": "GPL-3.0-or-later",
   "url": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",

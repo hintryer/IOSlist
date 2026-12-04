@@ -1,6 +1,6 @@
 {
     "version": "2.2.1",
-    "description": "PiliPlus: third-party BiliBili client for iOS",
+    "description": "基于 SwiftUI 的第三方百度贴吧客户端",
     "homepage": "https://github.com/bggRGjQaUbCoE/PiliPlus",
     "license": "GPL-3.0",
     "url": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1+5655.ipa",

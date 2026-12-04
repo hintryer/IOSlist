@@ -17,20 +17,21 @@
       "name": "AirBeep",
       "bundleIdentifier": "com.linkpass888.airbeep",
       "developerName": "LinkPass888",
-      "subtitle": "iOS IPA (unsigned) that silences the start/end beeps of the built-in iOS call recording feature.",
-      "localizedDescription": "iOS IPA (unsigned) that silences the start/end beeps of the built-in iOS call recording feature.",
+      "subtitle": "用于静音系统内置的通话录音提示音",
+      "localizedDescription": "用于静音系统内置的通话录音提示音",
       "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v2.5.2/airbeep-v2.5.2-unsigned.ipa",
       "size": 5880046,
       "version": "2.5.2",
-      "versionDate": "2026-12-04T01:56:17Z",
+      "versionDate": "2026-12-04T02:50:42Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/com.linkpass888.airbeep.png",
       "versions": [
         {
           "version": "2.5.2",
-          "date": "2026-12-04T01:56:17Z",
+          "date": "2026-12-04T02:50:42Z",
           "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v2.5.2/airbeep-v2.5.2-unsigned.ipa",
-          "localizedDescription": "iOS IPA (unsigned) that silences the start/end beeps of the built-in iOS call recording feature.",
+          "localizedDescription": "用于静音系统内置的通话录音提示音",
           "size": 5880046,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -38,20 +39,21 @@
       "name": "Asspp",
       "bundleIdentifier": "wiki.qaq.Asspp",
       "developerName": "Lakr233",
-      "subtitle": "Asspp: multi-account App Store client for iOS",
-      "localizedDescription": "Asspp: multi-account App Store client for iOS",
+      "subtitle": "多账号无缝切换、IPA 提取与管理、历史版本回退",
+      "localizedDescription": "多账号无缝切换、IPA 提取与管理、历史版本回退",
       "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
       "size": 16458246,
       "version": "4.2.0",
-      "versionDate": "2026-12-04T01:56:22Z",
+      "versionDate": "2026-12-04T02:50:48Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/wiki.qaq.Asspp.png",
       "versions": [
         {
           "version": "4.2.0",
-          "date": "2026-12-04T01:56:22Z",
+          "date": "2026-12-04T02:50:48Z",
           "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
-          "localizedDescription": "Asspp: multi-account App Store client for iOS",
+          "localizedDescription": "多账号无缝切换、IPA 提取与管理、历史版本回退",
           "size": 16458246,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -59,20 +61,21 @@
       "name": "DouDuo",
       "bundleIdentifier": "me.rrmm.douduo",
       "developerName": "81199000",
-      "subtitle": "DouDuo：适配 iPhone 和 iPad 的第三方抖音客户端",
-      "localizedDescription": "DouDuo：适配 iPhone 和 iPad 的第三方抖音客户端",
+      "subtitle": "适配 iPhone 和 iPad 的第三方抖音客户端",
+      "localizedDescription": "适配 iPhone 和 iPad 的第三方抖音客户端",
       "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
       "size": 22076053,
       "version": "2.0.8",
-      "versionDate": "2026-12-04T01:56:39Z",
+      "versionDate": "2026-12-04T02:50:56Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/me.rrmm.douduo.png",
       "versions": [
         {
           "version": "2.0.8",
-          "date": "2026-12-04T01:56:39Z",
+          "date": "2026-12-04T02:50:56Z",
           "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.8/DouDuo-2.0.8-unsigned.ipa",
-          "localizedDescription": "DouDuo：适配 iPhone 和 iPad 的第三方抖音客户端",
+          "localizedDescription": "适配 iPhone 和 iPad 的第三方抖音客户端",
           "size": 22076053,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -80,20 +83,21 @@
       "name": "GuoDuo",
       "bundleIdentifier": "me.rrmm.hongguo",
       "developerName": "81199000",
-      "subtitle": "GuoDuo：原生 SwiftUI 红果短剧客户端",
-      "localizedDescription": "GuoDuo：原生 SwiftUI 红果短剧客户端",
+      "subtitle": "原生 SwiftUI 红果短剧客户端",
+      "localizedDescription": "原生 SwiftUI 红果短剧客户端",
       "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
       "size": 8225246,
       "version": "1.1.6",
-      "versionDate": "2026-12-04T01:56:41Z",
+      "versionDate": "2026-12-04T02:50:59Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/me.rrmm.hongguo.png",
       "versions": [
         {
           "version": "1.1.6",
-          "date": "2026-12-04T01:56:41Z",
+          "date": "2026-12-04T02:50:59Z",
           "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.6/GuoDuo-1.1.6-unsigned.ipa",
-          "localizedDescription": "GuoDuo：原生 SwiftUI 红果短剧客户端",
+          "localizedDescription": "原生 SwiftUI 红果短剧客户端",
           "size": 8225246,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -101,20 +105,21 @@
       "name": "iPadn",
       "bundleIdentifier": "app.local.iPadn",
       "developerName": "mengangs",
-      "subtitle": "iPadn: iOS App Store IPA downloader and installer",
-      "localizedDescription": "iPadn: iOS App Store IPA downloader and installer",
+      "subtitle": " iOS 应用下载与 App Store 历史版本管理工具",
+      "localizedDescription": " iOS 应用下载与 App Store 历史版本管理工具",
       "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
       "size": 50052300,
       "version": "2.3.5",
-      "versionDate": "2026-12-04T01:56:54Z",
+      "versionDate": "2026-12-04T02:51:32Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/app.local.iPadn.png",
       "versions": [
         {
           "version": "2.3.5",
-          "date": "2026-12-04T01:56:54Z",
+          "date": "2026-12-04T02:51:32Z",
           "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
-          "localizedDescription": "iPadn: iOS App Store IPA downloader and installer",
+          "localizedDescription": " iOS 应用下载与 App Store 历史版本管理工具",
           "size": 50052300,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -122,20 +127,21 @@
       "name": "LiveContainer",
       "bundleIdentifier": "com.kdt.livecontainer",
       "developerName": "LiveContainer",
-      "subtitle": "Run iOS apps without actually installing them!",
-      "localizedDescription": "Run iOS apps without actually installing them!",
+      "subtitle": "开源电脑端侧载助手工具。",
+      "localizedDescription": "开源电脑端侧载助手工具。",
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
       "size": 23997759,
       "version": "3.8.14",
-      "versionDate": "2026-12-04T01:57:01Z",
+      "versionDate": "2026-12-04T02:51:59Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/com.kdt.livecontainer.png",
       "versions": [
         {
           "version": "3.8.14",
-          "date": "2026-12-04T01:57:01Z",
+          "date": "2026-12-04T02:51:59Z",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
-          "localizedDescription": "Run iOS apps without actually installing them!",
+          "localizedDescription": "开源电脑端侧载助手工具。",
           "size": 23997759,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -143,20 +149,21 @@
       "name": "PiliPlus",
       "bundleIdentifier": "com.example.piliplus",
       "developerName": "bggRGjQaUbCoE",
-      "subtitle": "PiliPlus: third-party BiliBili client for iOS",
-      "localizedDescription": "PiliPlus: third-party BiliBili client for iOS",
+      "subtitle": "基于 SwiftUI 的第三方百度贴吧客户端",
+      "localizedDescription": "基于 SwiftUI 的第三方百度贴吧客户端",
       "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1+5655.ipa",
       "size": 25053075,
       "version": "2.2.1",
-      "versionDate": "2026-12-04T01:57:07Z",
+      "versionDate": "2026-12-04T02:52:37Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/com.example.piliplus.png",
       "versions": [
         {
           "version": "2.2.1",
-          "date": "2026-12-04T01:57:07Z",
+          "date": "2026-12-04T02:52:37Z",
           "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1+5655.ipa",
-          "localizedDescription": "PiliPlus: third-party BiliBili client for iOS",
+          "localizedDescription": "基于 SwiftUI 的第三方百度贴吧客户端",
           "size": 25053075,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -164,20 +171,21 @@
       "name": "Swipt",
       "bundleIdentifier": "io.nekohasekai.swipt",
       "developerName": "swipt-automation",
-      "subtitle": "The universal iOS and Android automation platform",
-      "localizedDescription": "The universal iOS and Android automation platform",
+      "subtitle": "自动化平台。包含：切换 App Store 账号、 跳过中国广告",
+      "localizedDescription": "自动化平台。包含：切换 App Store 账号、 跳过中国广告",
       "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
       "size": 65347901,
       "version": "0.1.0",
-      "versionDate": "2026-12-04T01:57:28Z",
+      "versionDate": "2026-12-04T02:52:55Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/io.nekohasekai.swipt.png",
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-04T01:57:28Z",
+          "date": "2026-12-04T02:52:55Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-          "localizedDescription": "The universal iOS and Android automation platform",
+          "localizedDescription": "自动化平台。包含：切换 App Store 账号、 跳过中国广告",
           "size": 65347901,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -185,20 +193,21 @@
       "name": "TiebaPure",
       "bundleIdentifier": "dev.infinityf4p.tiebapure",
       "developerName": "infinityf4p",
-      "subtitle": "TiebaPure-iOS：SwiftUI 第三方百度贴吧客户端",
-      "localizedDescription": "TiebaPure-iOS：SwiftUI 第三方百度贴吧客户端",
+      "subtitle": "SwiftUI 第三方百度贴吧客户端",
+      "localizedDescription": "SwiftUI 第三方百度贴吧客户端",
       "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
       "size": 9347637,
       "version": "1.4.15",
-      "versionDate": "2026-12-04T01:57:33Z",
+      "versionDate": "2026-12-04T02:52:58Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/dev.infinityf4p.tiebapure.png",
       "versions": [
         {
           "version": "1.4.15",
-          "date": "2026-12-04T01:57:33Z",
+          "date": "2026-12-04T02:52:58Z",
           "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
-          "localizedDescription": "TiebaPure-iOS：SwiftUI 第三方百度贴吧客户端",
+          "localizedDescription": "SwiftUI 第三方百度贴吧客户端",
           "size": 9347637,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -206,20 +215,21 @@
       "name": "WQ Files",
       "bundleIdentifier": "cz.kolbi.wqfiles",
       "developerName": "kolbicz",
-      "subtitle": "WQ Files：iOS免越狱文件浏览器与应用数据管理器",
-      "localizedDescription": "WQ Files：iOS免越狱文件浏览器与应用数据管理器",
+      "subtitle": "iOS免越狱文件浏览器与应用数据管理器",
+      "localizedDescription": "iOS免越狱文件浏览器与应用数据管理器",
       "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
       "size": 2368670,
       "version": "0.9.32",
-      "versionDate": "2026-12-04T01:57:35Z",
+      "versionDate": "2026-12-04T02:52:59Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/cz.kolbi.wqfiles.png",
       "versions": [
         {
           "version": "0.9.32",
-          "date": "2026-12-04T01:57:35Z",
+          "date": "2026-12-04T02:52:59Z",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.32/WQFiles.ipa",
-          "localizedDescription": "WQ Files：iOS免越狱文件浏览器与应用数据管理器",
+          "localizedDescription": "iOS免越狱文件浏览器与应用数据管理器",
           "size": 2368670,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ]
     },
@@ -227,20 +237,21 @@
       "name": "知乎--",
       "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
       "developerName": "huamurui",
-      "subtitle": "zhihu-minus-minus：轻量第三方知乎客户端",
-      "localizedDescription": "zhihu-minus-minus：轻量第三方知乎客户端",
+      "subtitle": "轻量第三方知乎客户端",
+      "localizedDescription": "轻量第三方知乎客户端",
       "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
       "size": 14916202,
       "version": "0.10.1",
-      "versionDate": "2026-12-04T01:57:41Z",
+      "versionDate": "2026-12-04T02:53:32Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/com.huamurui.ZhihuMinusMinus.png",
       "versions": [
         {
           "version": "0.10.1",
-          "date": "2026-12-04T01:57:41Z",
+          "date": "2026-12-04T02:53:32Z",
           "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
-          "localizedDescription": "zhihu-minus-minus：轻量第三方知乎客户端",
+          "localizedDescription": "轻量第三方知乎客户端",
           "size": 14916202,
-          "minOSVersion": "15.0"
+          "minOSVersion": "17.0"
         }
       ]
     }

@@ -1,6 +1,6 @@
 {
   "version": "2.3.5",
-  "description": "iPadn: iOS App Store IPA downloader and installer",
+  "description": " iOS 应用下载与 App Store 历史版本管理工具",
   "homepage": "https://github.com/mengangs/ipadn",
   "license": "GPL-2.0",
   "url": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
