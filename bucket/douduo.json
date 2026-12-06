@@ -1,10 +1,10 @@
 {
-    "version": "2.1.0",
+    "version": "2.1.1",
     "description": "适配 iPhone 和 iPad 的第三方抖音客户端",
     "homepage": "https://github.com/81199000/DouDuo",
     "license": "GPL-3.0",
-    "url": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
-    "hash": "a97cea0be14eeae27f72345997cb205fa59c911f00845afe05d951e499c40078",
+    "url": "https://github.com/81199000/DouDuo/releases/download/v2.1.1/DouDuo-2.1.1-unsigned.ipa",
+    "hash": "c8c632d37dd9c2f0c323eac8a665ca0495dd40c6ab49aa9ca6e1ce5f93b3d3d1",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/81199000/DouDuo/releases/download/v$version/DouDuo-$version-unsigned.ipa"
