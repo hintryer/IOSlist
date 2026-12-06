@@ -8,9 +8,9 @@
   "featuredApps": [
     "com.linkpass888.airbeep",
     "wiki.qaq.Asspp",
-    "me.rrmm.douduo",
-    "me.rrmm.hongguo",
-    "app.local.iPadn"
+    "app.local.iPadn",
+    "com.kdt.livecontainer",
+    "com.example.piliplus"
   ],
   "apps": [
     {
@@ -22,12 +22,12 @@
       "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v2.5.2/airbeep-v2.5.2-unsigned.ipa",
       "size": 5880046,
       "version": "2.5.2",
-      "versionDate": "2026-12-06T01:07:59Z",
+      "versionDate": "2026-12-06T08:47:30Z",
       "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/com.linkpass888.airbeep.png",
       "versions": [
         {
           "version": "2.5.2",
-          "date": "2026-12-06T01:07:59Z",
+          "date": "2026-12-06T08:47:30Z",
           "downloadURL": "https://github.com/LinkPass888/AirBeep/releases/download/v2.5.2/airbeep-v2.5.2-unsigned.ipa",
           "localizedDescription": "用于静音系统内置的通话录音提示音",
           "size": 5880046,
@@ -44,59 +44,15 @@
       "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
       "size": 16458246,
       "version": "4.2.0",
-      "versionDate": "2026-12-06T01:07:58Z",
+      "versionDate": "2026-12-06T08:47:30Z",
       "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/wiki.qaq.Asspp.png",
       "versions": [
         {
           "version": "4.2.0",
-          "date": "2026-12-06T01:07:58Z",
+          "date": "2026-12-06T08:47:30Z",
           "downloadURL": "https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa",
           "localizedDescription": "多账号无缝切换、IPA 提取与管理、历史版本回退",
           "size": 16458246,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "DouDuo",
-      "bundleIdentifier": "me.rrmm.douduo",
-      "developerName": "81199000",
-      "subtitle": "适配 iPhone 和 iPad 的第三方抖音客户端",
-      "localizedDescription": "适配 iPhone 和 iPad 的第三方抖音客户端",
-      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
-      "size": 22084386,
-      "version": "2.0.9",
-      "versionDate": "2026-12-06T01:07:59Z",
-      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/me.rrmm.douduo.png",
-      "versions": [
-        {
-          "version": "2.0.9",
-          "date": "2026-12-06T01:07:59Z",
-          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.0.9/DouDuo-2.0.9-unsigned.ipa",
-          "localizedDescription": "适配 iPhone 和 iPad 的第三方抖音客户端",
-          "size": 22084386,
-          "minOSVersion": "17.0"
-        }
-      ]
-    },
-    {
-      "name": "GuoDuo",
-      "bundleIdentifier": "me.rrmm.hongguo",
-      "developerName": "81199000",
-      "subtitle": "原生 SwiftUI 红果短剧客户端",
-      "localizedDescription": "原生 SwiftUI 红果短剧客户端",
-      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.7/GuoDuo-1.1.7-unsigned.ipa",
-      "size": 8258168,
-      "version": "1.1.7",
-      "versionDate": "2026-12-06T01:07:59Z",
-      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/me.rrmm.hongguo.png",
-      "versions": [
-        {
-          "version": "1.1.7",
-          "date": "2026-12-06T01:07:59Z",
-          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.7/GuoDuo-1.1.7-unsigned.ipa",
-          "localizedDescription": "原生 SwiftUI 红果短剧客户端",
-          "size": 8258168,
           "minOSVersion": "17.0"
         }
       ]
@@ -110,12 +66,12 @@
       "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
       "size": 50052300,
       "version": "2.3.5",
-      "versionDate": "2026-12-06T01:08:00Z",
+      "versionDate": "2026-12-06T08:47:32Z",
       "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/app.local.iPadn.png",
       "versions": [
         {
           "version": "2.3.5",
-          "date": "2026-12-06T01:08:00Z",
+          "date": "2026-12-06T08:47:32Z",
           "downloadURL": "https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa",
           "localizedDescription": " iOS 应用下载与 App Store 历史版本管理工具",
           "size": 50052300,
@@ -132,12 +88,12 @@
       "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
       "size": 22028267,
       "version": "3.8.15",
-      "versionDate": "2026-12-06T01:08:01Z",
+      "versionDate": "2026-12-06T08:47:32Z",
       "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/com.kdt.livecontainer.png",
       "versions": [
         {
           "version": "3.8.15",
-          "date": "2026-12-06T01:08:01Z",
+          "date": "2026-12-06T08:47:32Z",
           "downloadURL": "https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa",
           "localizedDescription": "开源电脑端侧载助手工具。",
           "size": 22028267,
@@ -154,12 +110,12 @@
       "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1+5655.ipa",
       "size": 25053075,
       "version": "2.2.1",
-      "versionDate": "2026-12-06T01:08:00Z",
+      "versionDate": "2026-12-06T08:47:31Z",
       "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/com.example.piliplus.png",
       "versions": [
         {
           "version": "2.2.1",
-          "date": "2026-12-06T01:08:00Z",
+          "date": "2026-12-06T08:47:31Z",
           "downloadURL": "https://github.com/bggRGjQaUbCoE/PiliPlus/releases/download/2.2.1/PiliPlus_ios_2.2.1+5655.ipa",
           "localizedDescription": "基于 SwiftUI 的第三方百度贴吧客户端",
           "size": 25053075,
@@ -174,17 +130,17 @@
       "subtitle": "自动化平台。包含：切换 App Store 账号、 跳过中国广告",
       "localizedDescription": "自动化平台。包含：切换 App Store 账号、 跳过中国广告",
       "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
-      "size": 65547249,
+      "size": 65676016,
       "version": "0.1.0",
-      "versionDate": "2026-12-06T01:08:02Z",
+      "versionDate": "2026-12-06T08:47:33Z",
       "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/io.nekohasekai.swipt.png",
       "versions": [
         {
           "version": "0.1.0",
-          "date": "2026-12-06T01:08:02Z",
+          "date": "2026-12-06T08:47:33Z",
           "downloadURL": "https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa",
           "localizedDescription": "自动化平台。包含：切换 App Store 账号、 跳过中国广告",
-          "size": 65547249,
+          "size": 65676016,
           "minOSVersion": "17.0"
         }
       ]
@@ -198,12 +154,12 @@
       "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
       "size": 9347637,
       "version": "1.4.15",
-      "versionDate": "2026-12-06T01:07:58Z",
+      "versionDate": "2026-12-06T08:47:29Z",
       "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/dev.infinityf4p.tiebapure.png",
       "versions": [
         {
           "version": "1.4.15",
-          "date": "2026-12-06T01:07:58Z",
+          "date": "2026-12-06T08:47:29Z",
           "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa",
           "localizedDescription": "SwiftUI 第三方百度贴吧客户端",
           "size": 9347637,
@@ -220,15 +176,59 @@
       "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
       "size": 2411848,
       "version": "0.9.40",
-      "versionDate": "2026-12-06T01:07:58Z",
+      "versionDate": "2026-12-06T08:47:30Z",
       "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/cz.kolbi.wqfiles.png",
       "versions": [
         {
           "version": "0.9.40",
-          "date": "2026-12-06T01:07:58Z",
+          "date": "2026-12-06T08:47:30Z",
           "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa",
           "localizedDescription": "iOS免越狱文件浏览器与应用数据管理器",
           "size": 2411848,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "抖多",
+      "bundleIdentifier": "me.rrmm.douduo",
+      "developerName": "81199000",
+      "subtitle": "适配 iPhone 和 iPad 的第三方抖音客户端",
+      "localizedDescription": "适配 iPhone 和 iPad 的第三方抖音客户端",
+      "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
+      "size": 22087393,
+      "version": "2.1.0",
+      "versionDate": "2026-12-06T08:47:31Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/me.rrmm.douduo.png",
+      "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-06T08:47:31Z",
+          "downloadURL": "https://github.com/81199000/DouDuo/releases/download/v2.1.0/DouDuo-2.1.0-unsigned.ipa",
+          "localizedDescription": "适配 iPhone 和 iPad 的第三方抖音客户端",
+          "size": 22087393,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "果多",
+      "bundleIdentifier": "me.rrmm.hongguo",
+      "developerName": "81199000",
+      "subtitle": "原生 SwiftUI 红果短剧客户端",
+      "localizedDescription": "原生 SwiftUI 红果短剧客户端",
+      "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
+      "size": 10461903,
+      "version": "1.1.8",
+      "versionDate": "2026-12-06T08:47:30Z",
+      "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/me.rrmm.hongguo.png",
+      "versions": [
+        {
+          "version": "1.1.8",
+          "date": "2026-12-06T08:47:30Z",
+          "downloadURL": "https://github.com/81199000/GuoDuo/releases/download/v1.1.8/GuoDuo-1.1.8-unsigned.ipa",
+          "localizedDescription": "原生 SwiftUI 红果短剧客户端",
+          "size": 10461903,
           "minOSVersion": "17.0"
         }
       ]
@@ -242,12 +242,12 @@
       "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
       "size": 14916202,
       "version": "0.10.1",
-      "versionDate": "2026-12-06T01:07:58Z",
+      "versionDate": "2026-12-06T08:47:29Z",
       "iconURL": "https://raw.githubusercontent.com/hintryer/IOSlist/main/assets/icons/com.huamurui.ZhihuMinusMinus.png",
       "versions": [
         {
           "version": "0.10.1",
-          "date": "2026-12-06T01:07:58Z",
+          "date": "2026-12-06T08:47:29Z",
           "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa",
           "localizedDescription": "轻量第三方知乎客户端",
           "size": 14916202,
