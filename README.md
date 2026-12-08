@@ -13,5 +13,5 @@
 | RoamControl-0.9.9-Build105.ipa | 0.9.9 | [主页](https://github.com/seanhowarthdev/Roam-Control) | [下载](https://github.com/seanhowarthdev/Roam-Control/releases/download/v0.9.9/RoamControl-0.9.9-Build105.ipa) | 2026-12-07 |
 | Swipt.ipa | nightly | [主页](https://github.com/swipt-automation/swipt) | [下载](https://github.com/swipt-automation/swipt/releases/download/nightly/Swipt.ipa) | 2026-12-04 |
 | TiebaPure-v1.4.15-unsigned.ipa | 1.4.15 | [主页](https://github.com/infinityf4p/TiebaPure-iOS) | [下载](https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.4.15/TiebaPure-v1.4.15-unsigned.ipa) | 2026-12-04 |
-| WQFiles.ipa | 0.9.40 | [主页](https://github.com/kolbicz/WQFiles) | [下载](https://github.com/kolbicz/WQFiles/releases/download/v0.9.40/WQFiles.ipa) | 2026-12-04 |
+| WQFiles.ipa | 0.9.50 | [主页](https://github.com/kolbicz/WQFiles) | [下载](https://github.com/kolbicz/WQFiles/releases/download/v0.9.50/WQFiles.ipa) | 2026-12-08 |
 | zhihu-minus-minus-v0.10.1-unsigned.ipa | 0.10.1 | [主页](https://github.com/huamurui/zhihu-minus-minus) | [下载](https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.1/zhihu-minus-minus-v0.10.1-unsigned.ipa) | 2026-12-04 |
