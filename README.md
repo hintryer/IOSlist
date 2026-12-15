@@ -2,7 +2,7 @@
 
 | 名称 | 版本 | 主页 | 下载 | 更新日期 |
 | ---- | ---- | ---- | ---- | -------- |
-| airbeep-v3.0.5-unsigned.ipa | 3.0.5 | [主页](https://github.com/LinkPass888/AirBeep) | [下载](https://github.com/LinkPass888/AirBeep/releases/download/v3.0.5/airbeep-v3.0.5-unsigned.ipa) | 2026-12-12 |
+| airbeep-v3.0.7-unsigned.ipa | 3.0.7 | [主页](https://github.com/LinkPass888/AirBeep) | [下载](https://github.com/LinkPass888/AirBeep/releases/download/v3.0.7/airbeep-v3.0.7-unsigned.ipa) | 2026-12-14 |
 | Asspp.ipa | 4.2.2 | [主页](https://github.com/Lakr233/Asspp) | [下载](https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa) | 2026-12-04 |
 | DouDuo-2.3.0-unsigned.ipa | 2.3.0 | [主页](https://github.com/81199000/DouDuo) | [下载](https://github.com/81199000/DouDuo/releases/download/v2.3.0/DouDuo-2.3.0-unsigned.ipa) | 2026-12-10 |
 | GuoDuo-1.3.0-unsigned.ipa | 1.3.0 | [主页](https://github.com/81199000/GuoDuo) | [下载](https://github.com/81199000/GuoDuo/releases/download/v1.3.0/GuoDuo-1.3.0-unsigned.ipa) | 2026-12-10 |
