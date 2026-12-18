@@ -1,10 +1,10 @@
 {
-    "version": "0.9.74",
+    "version": "0.9.75",
     "description": "iOS免越狱文件浏览器与应用数据管理器",
     "homepage": "https://github.com/kolbicz/WQFiles",
     "license": "GPL-3.0",
-    "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.74/WQFiles.ipa",
-    "hash": "91cbc99f016d9cf517da5e872663a5d5619553c913e24e63da6f463cd9bc6ccf",
+    "url": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.75/WQFiles.ipa",
+    "hash": "8046962eaa844c6ebf930c0c147364bff81204a03ab9c153ca024e3c6a551f4b",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/kolbicz/WQFiles/releases/download/v$version/WQFiles.ipa"
