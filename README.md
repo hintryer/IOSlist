@@ -4,8 +4,8 @@
 | ---- | ---- | ---- | ---- | -------- |
 | airbeep-v3.0.8-unsigned.ipa | 3.0.8 | [主页](https://github.com/LinkPass888/AirBeep) | [下载](https://github.com/LinkPass888/AirBeep/releases/download/v3.0.8/airbeep-v3.0.8-unsigned.ipa) | 2026-12-15 |
 | Asspp.ipa | 4.2.2 | [主页](https://github.com/Lakr233/Asspp) | [下载](https://github.com/Lakr233/Asspp/releases/download/4.2.2/Asspp.ipa) | 2026-12-04 |
-| DouDuo-3.1.0-unsigned.ipa | 3.1.0 | [主页](https://github.com/81199000/DouDuo) | [下载](https://github.com/81199000/DouDuo/releases/download/v3.1.0/DouDuo-3.1.0-unsigned.ipa) | 2026-12-20 |
-| GuoDuo-1.3.2-unsigned.ipa | 1.3.2 | [主页](https://github.com/81199000/GuoDuo) | [下载](https://github.com/81199000/GuoDuo/releases/download/v1.3.2/GuoDuo-1.3.2-unsigned.ipa) | 2026-12-18 |
+| DouDuo-3.1.1-unsigned.ipa | 3.1.1 | [主页](https://github.com/81199000/DouDuo) | [下载](https://github.com/81199000/DouDuo/releases/download/v3.1.1/DouDuo-3.1.1-unsigned.ipa) | 2026-12-21 |
+| GuoDuo-2.0-unsigned.ipa | 2.0 | [主页](https://github.com/81199000/GuoDuo) | [下载](https://github.com/81199000/GuoDuo/releases/download/v2.0/GuoDuo-2.0-unsigned.ipa) | 2026-12-21 |
 | iloader-windows-x64.exe | 2.4.3 | [主页](https://iloader.app) | [下载](https://github.com/nab138/iloader/releases/download/v2.4.3/iloader-windows-x64.exe) | 2026-12-04 |
 | iPadn-2.3.5-unsigned.ipa | 2.3.5 | [主页](https://github.com/mengangs/ipadn) | [下载](https://github.com/mengangs/ipadn/releases/download/v2.3.5/iPadn-2.3.5-unsigned.ipa) | 2026-12-04 |
 | LiveContainer+SideStore.ipa | nightly | [主页](https://github.com/LiveContainer/LiveContainer) | [下载](https://github.com/LiveContainer/LiveContainer/releases/download/nightly/LiveContainer+SideStore.ipa) | 2026-12-04 |
