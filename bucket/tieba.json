@@ -1,10 +1,10 @@
 {
-    "version": "1.5.0",
+    "version": "1.5.1",
     "description": "SwiftUI 第三方百度贴吧客户端",
     "homepage": "https://github.com/infinityf4p/TiebaPure-iOS",
     "license": "GPL-3.0",
-    "url": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.0/TiebaPure-v1.5.0-unsigned.ipa",
-    "hash": "0cf40982be990d218a5104f2adc1aba0379787f6eeb5b6d0e3633d60142143ba",
+    "url": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.1/TiebaPure-v1.5.1-unsigned.ipa",
+    "hash": "ca69f34776ec9bc5110f380193f1cce1f1376597913cc57b756188c25737e6d4",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v$version/TiebaPure-v$version-unsigned.ipa"
