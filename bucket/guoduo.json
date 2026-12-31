@@ -1,10 +1,10 @@
 {
-    "version": "2.3",
+    "version": "2.4",
     "description": "原生 SwiftUI 红果短剧客户端",
     "homepage": "https://github.com/81199000/GuoDuo",
     "license": "GPL-3.0",
-    "url": "https://github.com/81199000/GuoDuo/releases/download/v2.3/GuoDuo-2.3-unsigned.ipa",
-    "hash": "0afc0b11aee2cfa70b71d0a02e642f37724cf7862ebf6a76fedc9f9f343a8625",
+    "url": "https://github.com/81199000/GuoDuo/releases/download/v2.4/GuoDuo-2.4-unsigned.ipa",
+    "hash": "b019e6e0e835968dc4e6d336dd717d9654d802d6c52a99c94e28ea619789a675",
     "checkver": "github",
     "autoupdate": {
         "url": "https://github.com/81199000/GuoDuo/releases/download/v$version/GuoDuo-$version-unsigned.ipa"
